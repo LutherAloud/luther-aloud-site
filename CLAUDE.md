@@ -66,3 +66,18 @@ regeneration.
 The git remote is still `stood6363/luther-aloud-site`; GitHub redirects
 pushes to the current `LutherAloud/luther-aloud-site`. Don't change the
 remote in-session.
+
+**After every push, wait for the Pages deploy run and report its
+result.** A push isn't finished until the deploy is green; a green
+`git push` and a red Pages run is a broken site, so poll the run
+(`.github/workflows/pages.yml`) to completion and say so one way or
+the other. If the deploy failed, the fix is the next task, not a
+follow-up.
+
+## "Beans done ✅"
+
+`Beans done ✅` only means "I'm finished, the user can relay my
+reply". It is not a success signal. End every reply with it, whether
+the task landed or not. Anything that failed, or that could not be
+checked, goes above it in plain language — never swept under the
+sign-off.
