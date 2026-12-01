@@ -76,8 +76,12 @@ follow-up.
 
 ## "Beans done ✅"
 
-`Beans done ✅` only means "I'm finished, the user can relay my
-reply". It is not a success signal. End every reply with it, whether
-the task landed or not. Anything that failed, or that could not be
-checked, goes above it in plain language — never swept under the
-sign-off.
+`Beans done ✅` means the whole task is finished, success or failure,
+and the user can relay the reply. Never use it while anything you
+started is still running — a Pages deploy you pushed, a background
+Bash job you're polling, a subagent you spawned. If you must end a
+turn with work still running, end with `⏳ Still running, not done`
+instead.
+
+Anything that failed or that you could not check goes above the
+sign-off in plain language, never swept under it.
