@@ -298,18 +298,6 @@ h3 { font-size: 1.15rem; line-height: 1.25; letter-spacing: 0.02em; }
 
 /* ---------- roadmap ---------- */
 
-.roadmap-totals {
-  font-family: var(--sans);
-  color: var(--ink-mute);
-  font-size: 1.1rem;
-  margin-bottom: 2rem;
-  padding: 0.9rem 1.2rem;
-  border: 1px dashed var(--card-border);
-  border-radius: 2px;
-  display: inline-block;
-}
-.roadmap-totals strong { color: var(--brass); font-weight: 600; }
-
 /* ---------- Period jump nav (static anchors, no JS) ---------- */
 
 .period-jump {
@@ -338,63 +326,6 @@ h3 { font-size: 1.15rem; line-height: 1.25; letter-spacing: 0.02em; }
   outline: none;
 }
 
-/* ---------- Up next card (one, above the periods) ---------- */
-
-.up-next {
-  margin: 0 0 2.4rem;
-}
-.up-next-eyebrow {
-  font-family: var(--sans);
-  font-size: 0.82rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--brass);
-  margin-bottom: 0.5rem;
-}
-.up-next-card {
-  position: relative;
-  padding: 1.4rem 1.6rem 1.5rem;
-  background:
-    linear-gradient(135deg, rgba(201, 162, 39, 0.10), rgba(62, 16, 20, 0.22)),
-    rgba(255, 250, 235, 0.03);
-  border: 1px solid var(--brass);
-  border-left: 4px solid var(--brass);
-  border-radius: 2px;
-  padding-right: 8.5rem;
-}
-.up-next-title {
-  font-family: var(--serif);
-  font-size: 1.7rem;
-  font-weight: 700;
-  color: var(--parchment);
-  margin: 0 0 0.25rem;
-}
-.up-next-sub {
-  color: var(--ink-soft);
-  font-style: italic;
-  font-size: 1.25rem;
-  margin: 0.2rem 0;
-}
-.up-next-note {
-  color: var(--ink-mute);
-  font-family: var(--sans);
-  font-size: 1.05rem;
-  margin: 0.55rem 0 0;
-}
-.up-next-badge {
-  position: absolute;
-  top: 1.25rem;
-  right: 1.1rem;
-  font-family: var(--sans);
-  font-size: 0.82rem;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--brass);
-  border: 1px solid var(--brass);
-  padding: 3px 9px;
-  border-radius: 2px;
-}
-
 /* ---------- Period section (five of these, one per life period) ---------- */
 
 .period {
@@ -405,41 +336,28 @@ h3 { font-size: 1.15rem; line-height: 1.25; letter-spacing: 0.02em; }
 .period-head {
   margin-bottom: 1.2rem;
 }
-/* 4px colored strip, bounded by two 1px gold rules, so it is visible
-   even when the period's accent matches the page background. */
-.period-strip {
+/* Gold double rule above the heading band: two 1px gold lines, 3px apart. */
+.period-rules {
   display: block;
-  height: 4px;
-  background: var(--period-accent);
+  height: 5px;
   border-top: 1px solid var(--brass);
   border-bottom: 1px solid var(--brass);
+  margin-bottom: 0.6rem;
 }
-.period-head-row {
-  display: flex;
-  align-items: baseline;
-  gap: 0.9rem;
-  flex-wrap: wrap;
-  margin-top: 1.1rem;
-}
+/* Full-width band in the period's colour, 1px gold outline so Period 1's
+   oxblood band still reads on the oxblood page. Cream heading text on top. */
 .period-name {
+  display: block;
+  margin: 0;
+  padding: 0.75rem 1.1rem;
+  background: var(--period-accent);
+  border: 1px solid var(--brass);
+  color: var(--parchment);
   font-family: var(--serif);
   font-size: clamp(1.5rem, 2.6vw, 1.9rem);
   font-weight: 600;
-  color: var(--parchment);
-  margin: 0;
   letter-spacing: 0.01em;
-}
-.period-accent-tag {
-  font-family: var(--sans);
-  font-size: 0.78rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--parchment);
-  background: var(--period-accent);
-  border: 1px solid var(--brass);
-  padding: 2px 10px;
-  border-radius: 2px;
-  white-space: nowrap;
+  line-height: 1.2;
 }
 .period-body {
   display: flex;

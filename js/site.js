@@ -125,39 +125,18 @@
     return li;
   }
 
-  function renderUpNext(upNext) {
-    var wrap = el("div", { cls: "up-next" });
-    wrap.appendChild(el("div", { cls: "up-next-eyebrow", text: "Up next" }));
-    var card = el("div", { cls: "up-next-card" });
-    card.appendChild(el("h3", { cls: "up-next-title", text: upNext.title }));
-    if (upNext.subtitle) {
-      card.appendChild(el("p", { cls: "up-next-sub", text: upNext.subtitle }));
-    }
-    if (upNext.note) {
-      card.appendChild(el("p", { cls: "up-next-note", text: upNext.note }));
-    }
-    card.appendChild(el("span", { cls: "up-next-badge", text: "coming soon" }));
-    wrap.appendChild(card);
-    return wrap;
-  }
-
   function renderPeriod(period) {
     var sec = el("section", {
       cls: "period",
-      attrs: { id: period.id, "data-accent-name": period.accent_name || "" }
+      attrs: { id: period.id }
     });
     if (period.accent) {
       sec.style.setProperty("--period-accent", period.accent);
     }
 
     var head = el("header", { cls: "period-head" });
-    head.appendChild(el("span", { cls: "period-strip", attrs: { "aria-hidden": "true" } }));
-    var headRow = el("div", { cls: "period-head-row" });
-    headRow.appendChild(el("h3", { cls: "period-name", text: period.name }));
-    if (period.accent_name) {
-      headRow.appendChild(el("span", { cls: "period-accent-tag", text: period.accent_name }));
-    }
-    head.appendChild(headRow);
+    head.appendChild(el("div", { cls: "period-rules", attrs: { "aria-hidden": "true" } }));
+    head.appendChild(el("h3", { cls: "period-name", text: period.name }));
     sec.appendChild(head);
 
     // Collect planned runs into a single <ul> each; cards sit between.
@@ -187,26 +166,9 @@
     if (!root) return;
     root.innerHTML = "";
 
-    if (data.up_next) {
-      root.appendChild(renderUpNext(data.up_next));
-    }
-
-    var totalLive = 0;
     (data.periods || []).forEach(function (period) {
       root.appendChild(renderPeriod(period));
-      period.entries.forEach(function (entry) {
-        if (entry.status === "live") {
-          totalLive += (entry.parts_total || 1);
-        } else if (entry.status === "in-progress") {
-          totalLive += Math.max(0, Math.min(entry.parts_published || 0, entry.parts_total || 0));
-        }
-      });
     });
-
-    var totalsEl = document.getElementById("roadmap-totals");
-    if (totalsEl) {
-      totalsEl.innerHTML = "<strong>" + totalLive + "</strong> episodes live.";
-    }
   }
 
   function renderError(msg) {

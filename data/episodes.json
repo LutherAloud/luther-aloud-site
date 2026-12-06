@@ -5,19 +5,12 @@
     "last_updated": "2026-12-06"
   },
 
-  "up_next": {
-    "title": "Luther's Letters",
-    "subtitle": "Letters 1–16 (1507–1517)",
-    "note": "In production. The first of Currie's letter episodes; later letters follow in date order."
-  },
-
   "periods": [
     {
       "id": "period-1",
-      "name": "Period 1: to 1520",
-      "years": "to 1520",
+      "name": "Period 1: 1507–1520",
+      "years": "1507–1520",
       "accent": "#3E1014",
-      "accent_name": "oxblood",
       "entries": [
         { "status": "planned", "title": "Letters", "year": "1507–1520", "detail": "Luther's letters of these years (Currie)" },
         { "num": 1, "title": "The Ninety-Five Theses", "subtitle": "Disputation on the Power and Efficacy of Indulgences", "year": "Oct 1517", "vol": "I", "duration": "27 min", "status": "live", "youtube_url": "https://youtu.be/m0QvFTMnuWk" },
@@ -46,7 +39,6 @@
       "name": "Period 2: 1521–1522",
       "years": "1521–1522",
       "accent": "#14233F",
-      "accent_name": "midnight blue",
       "entries": [
         { "status": "planned", "title": "Letters", "year": "1521–1522", "detail": "Luther's letters of these years (Currie)" },
         { "status": "planned", "title": "To the Leipzig Goat", "year": "1521" },
@@ -67,7 +59,6 @@
       "name": "Period 3: 1523–1529",
       "years": "1523–1529",
       "accent": "#142E22",
-      "accent_name": "forest green",
       "entries": [
         { "status": "planned", "title": "The Right and Power of a Christian Congregation or Community to Judge All Teaching and to Call, Appoint, and Dismiss Teachers", "year": "1523" },
         { "status": "planned", "title": "Preface to an Ordinance of a Common Chest", "year": "1523" },
@@ -116,7 +107,6 @@
       "name": "Period 4: 1530–1537",
       "years": "1530–1537",
       "accent": "#36163C",
-      "accent_name": "aubergine",
       "entries": [
         { "status": "planned", "title": "An Exposition of the Eighty-Second Psalm", "year": "1530" },
         { "status": "planned", "title": "An Exhortation to the Clergy Assembled at the Diet at Augsburg", "year": "1530" },
@@ -144,7 +134,6 @@
       "name": "Period 5: 1538–1546",
       "years": "1538–1546",
       "accent": "#222326",
-      "accent_name": "charcoal",
       "entries": [
         { "status": "planned", "title": "Letters", "year": "1538–1546", "detail": "Luther's letters of these years (Currie)" },
         { "status": "planned", "title": "The Three Creeds", "year": "1538" },
