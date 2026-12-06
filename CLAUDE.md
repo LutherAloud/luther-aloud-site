@@ -76,12 +76,14 @@ follow-up.
 
 ## "Beans done ✅"
 
-`Beans done ✅` means the whole task is finished, success or failure,
-and the user can relay the reply. Never use it while anything you
-started is still running — a Pages deploy you pushed, a background
-Bash job you're polling, a subagent you spawned. If you must end a
-turn with work still running, end with `⏳ Still running, not done`
-instead.
+When the whole task is finished, success or not, end with
+`Beans done ✅`. If anything is still running, end with
+`⏳ Still running, not done` instead.
+
+The common traps: a Pages deploy you pushed and have not yet
+confirmed green; a background Bash job you are polling; a subagent
+that has not reported back. Any of those means the task is still
+running, so use `⏳ Still running, not done`.
 
 Anything that failed or that you could not check goes above the
 sign-off in plain language, never swept under it.

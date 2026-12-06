@@ -2,109 +2,161 @@
   "meta": {
     "channel_url": "https://youtube.com/@LutherAloud",
     "about_video_description": "Luther Aloud narrates Martin Luther's works — one work per episode, in the order he wrote them, from the Ninety-Five Theses of 1517 through the sermons, commentaries, and letters of his last years. The audio is the point; where it's shown as video, the picture is a still cover and the narration plays over it.",
-    "last_updated": "2026-09-18",
-    "totals_note": "The Holman treatises, the Lenker sermons and commentaries, and the standalone classics — treated as one corpus, in the order they were written."
+    "last_updated": "2026-12-06"
   },
-  "phases": [
+
+  "up_next": {
+    "title": "Luther's Letters",
+    "subtitle": "Letters 1–16 (1507–1517)",
+    "note": "In production. The first of Currie's letter episodes; later letters follow in date order."
+  },
+
+  "periods": [
     {
-      "id": "phase-1",
-      "name": "Phase 1 — The Holman Edition",
-      "years": "1517–1546",
-      "source": "Works of Martin Luther, with Introductions and Notes (A. J. Holman Co., 6 vols, 1915–1932). Digitized on Project Gutenberg and the Internet Archive.",
-      "note": "Ordered chronologically by composition, starting at the Ninety-Five Theses.",
-      "groups": [
-        {
-          "id": "holman-i-ii",
-          "name": "Holman Vols. I–II — early treatises (1517–1522)",
-          "entries": [
-            { "num": 1, "title": "The Ninety-Five Theses", "subtitle": "Disputation on the Power and Efficacy of Indulgences", "year": "Oct 1517", "vol": "I", "duration": "27 min", "status": "live", "youtube_url": "https://youtu.be/m0QvFTMnuWk" },
-            { "num": 2, "title": "A Treatise on Baptism", "subtitle": "The Holy and Blessed Sacrament of Baptism", "year": "Nov 1519", "vol": "I", "duration": "35 min", "status": "live", "youtube_url": "https://youtu.be/Yaod9sy8Ago", "thumbnail": "assets/cover-baptism.jpg" },
-            { "num": 3, "title": "A Treatise Concerning the Blessed Sacrament and Concerning the Brotherhoods", "subtitle": "The Holy and True Body of Christ", "year": "late 1519", "vol": "II", "duration": "52 min", "status": "live", "youtube_url": "https://youtu.be/367Bv84qsJg", "thumbnail": "assets/cover-blessed-sacrament.jpg" },
-            { "num": 4, "title": "The Fourteen of Consolation", "year": "1519–20", "vol": "I", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLOnemTVydpDA", "thumbnail": "assets/cover-fourteen-of-consolation.jpg", "parts_total": 2 },
-            { "num": 5, "title": "A Treatise Concerning the Ban", "subtitle": "Ein Sermon von dem Bann", "year": "early 1520", "vol": "II", "duration": "40 min", "status": "live", "youtube_url": "https://youtu.be/FGi6TUhmRro", "thumbnail": "assets/cover-ban.jpg" },
-            { "num": 6, "title": "A Brief Explanation of the Ten Commandments, the Creed, and the Lord's Prayer", "subtitle": "Eine kurze Form der zehn Gebote, eine kurze Form des Glaubens, eine kurze Form des Vaterunsers", "year": "1520", "vol": "II", "duration": "57 min", "status": "live", "youtube_url": "https://youtu.be/nZFd0U-OJvc", "thumbnail": "assets/cover-brief-explanation.jpg" },
-            { "num": 7, "title": "A Discussion of Confession", "subtitle": "Confitendi Ratio", "year": "Apr 1520", "vol": "I", "duration": "42 min", "status": "live", "youtube_url": "https://youtu.be/Dm82LNLmgJI", "thumbnail": "assets/cover-confession.jpg" },
-            { "num": 8, "episode_number": 2, "title": "A Treatise on Good Works", "year": "May 1520", "vol": "I", "duration": "10 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLC8d1nYZiD6o", "thumbnail": "assets/cover-good-works.jpg", "parts_total": 10 },
-            { "num": 9, "title": "The Papacy at Rome", "subtitle": "An Answer to the Celebrated Romanist at Leipzig", "year": "Jun 1520", "vol": "I", "duration": "3 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLY62q8RxAVHk", "thumbnail": "assets/cover-papacy-at-rome.jpg", "parts_total": 3 },
-            { "num": 10, "title": "A Treatise on the New Testament", "subtitle": "That Is, the Holy Mass", "year": "Aug 1520", "vol": "I", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLRZowPcnWCEk", "thumbnail": "assets/cover-new-testament.jpg", "parts_total": 2 },
-            { "num": 11, "title": "An Open Letter to the Christian Nobility", "subtitle": "Of the German Nation Concerning the Reform of the Christian Estate", "year": "Aug 1520", "vol": "II", "duration": "5 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLBD3iqjh0kYo", "thumbnail": "assets/cover-christian-nobility.jpg", "parts_total": 5 },
-            { "num": 12, "title": "The Babylonian Captivity of the Church", "subtitle": "A Prelude", "year": "Oct 1520", "vol": "II", "duration": "5 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLLkrgyPzP7WU", "thumbnail": "assets/cover-babylonian-captivity.jpg", "parts_total": 5 },
-            { "num": 13, "title": "A Treatise on Christian Liberty", "subtitle": "De Libertate Christiana", "year": "Nov 1520", "vol": "II", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLMGT_Tjl06CY", "thumbnail": "assets/cover-christian-liberty.jpg", "parts_total": 2 },
-            { "num": 14, "title": "The Eight Wittenberg Sermons", "year": "Mar 1522", "vol": "II", "estimated_length": "~2 hr", "estimated_episodes": 8, "status": "coming-soon" },
-            { "num": 15, "title": "The Doctrines of Men (On Avoiding the Doctrines of Men)", "year": 1522, "vol": "II", "estimated_length": "~30 min", "status": "coming-soon" },
-            { "num": 16, "title": "Luther's Prefaces to His Works", "year": "1539/1545", "vol": "I", "estimated_length": "~30 min", "status": "coming-soon" }
-          ]
-        },
-        {
-          "id": "holman-iii-vi",
-          "name": "Holman Vols. III–VI — later treatises & letters (1520s–1540s)",
-          "note": "Placeholder groupings. Each volume is expanded into its per-work episode list at build time.",
-          "entries": [
-            { "num": 17, "title": "Works in Volume III — treatises & letters", "year": "1520s", "vol": "III", "estimated_length": "~4 hr", "estimated_episodes": 5, "status": "coming-soon" },
-            { "num": 18, "title": "Works in Volume IV — treatises & letters", "year": "1520s", "vol": "IV", "estimated_length": "~4 hr", "estimated_episodes": 5, "status": "coming-soon" },
-            { "num": 19, "title": "Works in Volume V — treatises & letters", "year": "1520s–30s", "vol": "V", "estimated_length": "~4 hr", "estimated_episodes": 5, "status": "coming-soon" },
-            { "num": 20, "title": "Works in Volume VI — treatises & letters", "year": "1520s–40s", "vol": "VI", "estimated_length": "~4 hr", "estimated_episodes": 5, "status": "coming-soon" }
-          ]
-        }
+      "id": "period-1",
+      "name": "Period 1: to 1520",
+      "years": "to 1520",
+      "accent": "#3E1014",
+      "accent_name": "oxblood",
+      "entries": [
+        { "status": "planned", "title": "Letters", "year": "1507–1520", "detail": "Luther's letters of these years (Currie)" },
+        { "num": 1, "title": "The Ninety-Five Theses", "subtitle": "Disputation on the Power and Efficacy of Indulgences", "year": "Oct 1517", "vol": "I", "duration": "27 min", "status": "live", "youtube_url": "https://youtu.be/m0QvFTMnuWk" },
+        { "status": "planned", "title": "Commentary on the Psalms", "year": "1519", "detail": "Psalms 1–22" },
+        { "status": "planned", "title": "An Explanation of the Lord's Prayer for Simple Laymen", "year": "1519" },
+        { "status": "planned", "title": "A Meditation on Christ's Passion", "year": "1519", "detail": "Church Postil, Good Friday" },
+        { "num": 2, "title": "A Treatise on Baptism", "subtitle": "The Holy and Blessed Sacrament of Baptism", "year": "Nov 1519", "vol": "I", "duration": "35 min", "status": "live", "youtube_url": "https://youtu.be/Yaod9sy8Ago", "thumbnail": "assets/cover-baptism.jpg" },
+        { "num": 3, "title": "A Treatise Concerning the Blessed Sacrament and Concerning the Brotherhoods", "subtitle": "The Holy and True Body of Christ", "year": "late 1519", "vol": "II", "duration": "52 min", "status": "live", "youtube_url": "https://youtu.be/367Bv84qsJg", "thumbnail": "assets/cover-blessed-sacrament.jpg" },
+        { "num": 7, "title": "A Discussion of Confession", "subtitle": "Confitendi Ratio", "year": "Apr 1520", "vol": "I", "duration": "42 min", "status": "live", "youtube_url": "https://youtu.be/Dm82LNLmgJI", "thumbnail": "assets/cover-confession.jpg" },
+        { "num": 10, "title": "A Treatise on the New Testament", "subtitle": "That Is, the Holy Mass", "year": "Aug 1520", "vol": "I", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLRZowPcnWCEk", "thumbnail": "assets/cover-new-testament.jpg", "parts_total": 2 },
+        { "num": 5, "title": "A Treatise Concerning the Ban", "subtitle": "Ein Sermon von dem Bann", "year": "early 1520", "vol": "II", "duration": "40 min", "status": "live", "youtube_url": "https://youtu.be/FGi6TUhmRro", "thumbnail": "assets/cover-ban.jpg" },
+        { "num": 6, "title": "A Brief Explanation of the Ten Commandments, the Creed, and the Lord's Prayer", "subtitle": "Eine kurze Form der zehn Gebote, eine kurze Form des Glaubens, eine kurze Form des Vaterunsers", "year": "1520", "vol": "II", "duration": "57 min", "status": "live", "youtube_url": "https://youtu.be/nZFd0U-OJvc", "thumbnail": "assets/cover-brief-explanation.jpg" },
+        { "status": "planned", "title": "The Magnificat", "year": "1520" },
+        { "status": "planned", "title": "A Treatise on Usury", "year": "1520" },
+        { "num": 4, "title": "The Fourteen of Consolation", "year": "1519–20", "vol": "I", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLOnemTVydpDA", "thumbnail": "assets/cover-fourteen-of-consolation.jpg", "parts_total": 2 },
+        { "num": 8, "title": "A Treatise on Good Works", "year": "May 1520", "vol": "I", "duration": "10 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLC8d1nYZiD6o", "thumbnail": "assets/cover-good-works.jpg", "parts_total": 10 },
+        { "num": 9, "title": "The Papacy at Rome", "subtitle": "An Answer to the Celebrated Romanist at Leipzig", "year": "Jun 1520", "vol": "I", "duration": "3 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLY62q8RxAVHk", "thumbnail": "assets/cover-papacy-at-rome.jpg", "parts_total": 3 },
+        { "num": 11, "title": "An Open Letter to the Christian Nobility", "subtitle": "Of the German Nation Concerning the Reform of the Christian Estate", "year": "Aug 1520", "vol": "II", "duration": "5 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLBD3iqjh0kYo", "thumbnail": "assets/cover-christian-nobility.jpg", "parts_total": 5 },
+        { "num": 12, "title": "The Babylonian Captivity of the Church", "subtitle": "A Prelude", "year": "Oct 1520", "vol": "II", "duration": "5 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLLkrgyPzP7WU", "thumbnail": "assets/cover-babylonian-captivity.jpg", "parts_total": 5 },
+        { "num": 13, "title": "A Treatise on Christian Liberty", "subtitle": "De Libertate Christiana", "year": "Nov 1520", "vol": "II", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLMGT_Tjl06CY", "thumbnail": "assets/cover-christian-liberty.jpg", "parts_total": 2 }
       ]
     },
+
     {
-      "id": "phase-2",
-      "name": "Phase 2 — The Lenker Standard Edition",
-      "years": "sermons & commentaries, 1903–1909 edition",
-      "source": "The Standard Edition of Luther's Works, ed. John Nicholas Lenker (1903–1909). Digitized on the Internet Archive; index links via Reformed Books Online.",
-      "note": "Sermon collections are one episode per sermon — the natural unit — so the episode count grows large. The groupings follow the Lenker Edition's own volume order, which runs through the church year (Advent, Epiphany, Easter, Trinity) rather than by composition date. Individual titles are TBD.",
-      "groups": [
-        {
-          "id": "church-postils",
-          "name": "Church Postils — Gospel sermons for the church year",
-          "entries": [
-            { "num": 21, "title": "Church Postils — Advent to Epiphany (Vol. 1)", "year": "sermons 1520s–1540s", "estimated_length": "~15 hr", "estimated_episodes": 35, "status": "coming-soon" },
-            { "num": 22, "title": "Church Postils — Epiphany, Lent & Easter (Vol. 2)", "year": "sermons 1520s–1540s", "estimated_length": "~15 hr", "estimated_episodes": 35, "status": "coming-soon" },
-            { "num": 23, "title": "Church Postils — Pentecost & Missionary Sermons (Vols. 3 & 5)", "year": "sermons 1520s–1540s", "estimated_length": "~20 hr", "estimated_episodes": 45, "status": "coming-soon" },
-            { "num": 24, "title": "Church Postils — After Trinity (Vol. 4)", "year": "sermons 1520s–1540s", "estimated_length": "~15 hr", "estimated_episodes": 35, "status": "coming-soon" }
-          ]
-        },
-        {
-          "id": "epistle-sermons",
-          "name": "Epistle Sermons — for the church year",
-          "entries": [
-            { "num": 25, "title": "Epistle Sermons — Advent & Christmas", "year": "sermons 1520s–1540s", "estimated_length": "~12 hr", "estimated_episodes": 30, "status": "coming-soon" },
-            { "num": 26, "title": "Epistle Sermons — Epiphany, Easter & Pentecost", "year": "sermons 1520s–1540s", "estimated_length": "~12 hr", "estimated_episodes": 30, "status": "coming-soon" },
-            { "num": 27, "title": "Epistle Sermons — Trinity to Advent", "year": "sermons 1520s–1540s", "estimated_length": "~12 hr", "estimated_episodes": 30, "status": "coming-soon" }
-          ]
-        },
-        {
-          "id": "lenker-commentaries",
-          "name": "Lenker Commentaries",
-          "entries": [
-            { "num": 28, "title": "Commentary on Psalms 1–22", "year": "lectures 1519–1521", "estimated_length": "~10 hr", "estimated_episodes": 22, "status": "coming-soon" },
-            { "num": 29, "title": "Commentary on Genesis (chapters 1–9)", "year": "lectures 1535–1545", "estimated_length": "~15 hr", "estimated_episodes": 15, "status": "coming-soon" }
-          ]
-        }
+      "id": "period-2",
+      "name": "Period 2: 1521–1522",
+      "years": "1521–1522",
+      "accent": "#14233F",
+      "accent_name": "midnight blue",
+      "entries": [
+        { "status": "planned", "title": "Letters", "year": "1521–1522", "detail": "Luther's letters of these years (Currie)" },
+        { "status": "planned", "title": "To the Leipzig Goat", "year": "1521" },
+        { "status": "planned", "title": "Reply to the Answer of the Leipzig Goat", "year": "1521" },
+        { "status": "planned", "title": "An Argument in Defense of All the Articles of Dr. Martin Luther Wrongly Condemned in the Roman Bull", "year": "1521" },
+        { "status": "planned", "title": "Answer to the Superchristian, Superspiritual, and Superlearned Book of Goat Emser", "year": "1521" },
+        { "status": "planned", "title": "An Earnest Exhortation for All Christians, Warning Them Against Insurrection and Rebellion", "year": "1522" },
+        { "status": "planned", "title": "Church Postil", "year": "1522", "detail": "12 sermons" },
+        { "status": "planned", "title": "Epistle Sermons", "year": "1522", "detail": "12 sermons" },
+        { "status": "planned", "title": "The Eight Wittenberg Sermons", "year": "1522", "detail": "8 sermons" },
+        { "status": "planned", "title": "That Doctrines of Men Are to Be Rejected", "year": "1522" },
+        { "status": "planned", "title": "Prefaces to the Books of the Bible", "year": "1522", "detail": "18 prefaces" }
       ]
     },
+
     {
-      "id": "phase-3",
-      "name": "Phase 3 — Standalone classics",
-      "years": "major works with their own historic English translations",
-      "source": "Historic English translations not part of the Holman or Lenker editions.",
-      "note": "Several overlap thematically with Phase 1 but use distinct translations. Christian Liberty appears in both Phase 1 (Holman) and Phase 3 (Grignon); the Grignon reading is optional.",
-      "groups": [
-        {
-          "id": "standalone-classics",
-          "name": "Standalone classics",
-          "entries": [
-            { "num": 30, "title": "Concerning Christian Liberty (alternate translation)", "year": "Nov 1520", "estimated_length": "~1 hr", "estimated_episodes": 1, "status": "coming-soon", "note": "Optional alternate reading. The Holman translation is narrated in Phase 1." },
-            { "num": 31, "title": "The Bondage of the Will", "year": 1525, "estimated_length": "~9 hr", "estimated_episodes": 11, "status": "coming-soon" },
-            { "num": 32, "title": "The Small Catechism", "year": 1529, "estimated_length": "~20 min", "estimated_episodes": 1, "status": "coming-soon" },
-            { "num": 33, "title": "The Large Catechism", "year": 1529, "estimated_length": "~2.5 hr", "estimated_episodes": 3, "status": "coming-soon" },
-            { "num": 34, "title": "A Commentary on St. Paul's Epistle to the Galatians", "year": 1535, "estimated_length": "~12 hr", "estimated_episodes": 15, "status": "coming-soon" },
-            { "num": 35, "title": "Selected Letters of Martin Luther", "year": "1507–1546", "estimated_length": "~8 hr", "estimated_episodes": 10, "status": "coming-soon" },
-            { "num": 36, "title": "The Table Talk of Martin Luther", "year": "1566 (compiled)", "estimated_length": "~10 hr", "estimated_episodes": 13, "status": "coming-soon" },
-            { "num": 37, "title": "A Manual of the Book of Psalms", "year": "—", "estimated_length": "~4 hr", "estimated_episodes": 5, "status": "coming-soon" }
-          ]
-        }
+      "id": "period-3",
+      "name": "Period 3: 1523–1529",
+      "years": "1523–1529",
+      "accent": "#142E22",
+      "accent_name": "forest green",
+      "entries": [
+        { "status": "planned", "title": "The Right and Power of a Christian Congregation or Community to Judge All Teaching and to Call, Appoint, and Dismiss Teachers", "year": "1523" },
+        { "status": "planned", "title": "Preface to an Ordinance of a Common Chest", "year": "1523" },
+        { "status": "planned", "title": "The Order of Baptism Translated into German", "year": "1523" },
+        { "status": "planned", "title": "How One Shall Properly and Intelligibly Baptize a Person into the Christian Faith", "year": "1523" },
+        { "status": "planned", "title": "Luther's Hymns", "year": "1523" },
+        { "status": "planned", "title": "Prefaces to the Books of the Bible", "year": "1523–1528", "detail": "9 prefaces" },
+        { "status": "planned", "title": "Church Postil", "year": "1523–1526", "detail": "101 sermons" },
+        { "status": "planned", "title": "Letters", "year": "1523–1529", "detail": "Luther's letters of these years (Currie)" },
+        { "status": "planned", "title": "The First Epistle of St. Peter", "year": "1523", "detail": "5 chapters" },
+        { "status": "planned", "title": "The Second Epistle of St. Peter", "year": "1523" },
+        { "status": "planned", "title": "The Epistle of St. Jude", "year": "1523" },
+        { "status": "planned", "title": "Secular Authority: To What Extent It Should Be Obeyed", "year": "1523" },
+        { "status": "planned", "title": "To the Knights of the Teutonic Order", "year": "1523" },
+        { "status": "planned", "title": "Concerning the Ordering of Divine Worship in the Congregation", "year": "1523" },
+        { "status": "planned", "title": "Formula of Mass and Communion for the Church at Wittenberg", "year": "1523" },
+        { "status": "planned", "title": "On Trading and Usury", "year": "1524" },
+        { "status": "planned", "title": "To the Councilmen of All Cities in Germany That They Establish and Maintain Christian Schools", "year": "1524" },
+        { "status": "planned", "title": "Preface to the Spiritual Hymn Booklet", "year": "1524" },
+        { "status": "planned", "title": "The Burning of Friar Henry", "year": "1525" },
+        { "status": "planned", "title": "The Canon of the Mass", "year": "1525" },
+        { "status": "planned", "title": "A Preface Suggested for Use at the Holy Communion", "year": "1525" },
+        { "status": "planned", "title": "Exhortation to the Christians in Livonia Concerning Public Worship and Unity", "year": "1525" },
+        { "status": "planned", "title": "Epistle Sermons", "year": "1525–1526", "detail": "60 sermons" },
+        { "status": "planned", "title": "Admonition to Peace", "year": "1525" },
+        { "status": "planned", "title": "Against the Robbing and Murdering Hordes of Peasants", "year": "1525" },
+        { "status": "planned", "title": "An Open Letter Concerning the Hard Book Against the Peasants", "year": "1525" },
+        { "status": "planned", "title": "On the Bondage of the Will", "year": "1525" },
+        { "status": "planned", "title": "Whether Soldiers, Too, Can Be Saved", "year": "1526" },
+        { "status": "planned", "title": "The German Mass and Order of Service", "year": "1526" },
+        { "status": "planned", "title": "The Order of Baptism Newly Revised", "year": "1526" },
+        { "status": "planned", "title": "The Latin Litany Corrected", "year": "1528" },
+        { "status": "planned", "title": "Exposition of the Seventeenth Chapter of John", "year": "1528" },
+        { "status": "planned", "title": "A Short Method of Confessing to the Priest, for the Use of Simple Folk", "year": "1529" },
+        { "status": "planned", "title": "A Marriage Booklet for Simple Pastors", "year": "1529" },
+        { "status": "planned", "title": "The German Litany", "year": "1529" },
+        { "status": "planned", "title": "Preface to Spiritual Hymns Newly Revised", "year": "1529" },
+        { "status": "planned", "title": "On War Against the Turk", "year": "1529" },
+        { "status": "planned", "title": "The Large Catechism", "year": "1529" },
+        { "status": "planned", "title": "The Small Catechism", "year": "1529" }
+      ]
+    },
+
+    {
+      "id": "period-4",
+      "name": "Period 4: 1530–1537",
+      "years": "1530–1537",
+      "accent": "#36163C",
+      "accent_name": "aubergine",
+      "entries": [
+        { "status": "planned", "title": "An Exposition of the Eighty-Second Psalm", "year": "1530" },
+        { "status": "planned", "title": "An Exhortation to the Clergy Assembled at the Diet at Augsburg", "year": "1530" },
+        { "status": "planned", "title": "Prefaces to the Books of the Bible", "year": "1530–1534", "detail": "15 prefaces" },
+        { "status": "planned", "title": "Letters", "year": "1530–1537", "detail": "Luther's letters of these years (Currie)" },
+        { "status": "planned", "title": "Commentary on the Sermon on the Mount", "year": "1530", "detail": "Matthew 5–7" },
+        { "status": "planned", "title": "Admonition Concerning the Sacrament of the Body and Blood of Our Lord", "year": "1530" },
+        { "status": "planned", "title": "A Sermon on Keeping Children in School", "year": "1530" },
+        { "status": "planned", "title": "On Translating", "year": "1530" },
+        { "status": "planned", "title": "A Manual of the Book of Psalms", "year": "1531" },
+        { "status": "planned", "title": "Commentary on Galatians", "year": "1531", "detail": "preface and 6 chapters" },
+        { "status": "planned", "title": "Table Talk", "year": "1531", "detail": "44 chapters" },
+        { "status": "planned", "title": "House Postil", "year": "1531", "detail": "86 sermons" },
+        { "status": "planned", "title": "An Exposition of the Fifty-first Psalm", "year": "1532" },
+        { "status": "planned", "title": "The Sum of the Christian Life", "year": "1532" },
+        { "status": "planned", "title": "Commentary on the Psalms of Degrees", "year": "1532", "detail": "Psalms 120–134" },
+        { "status": "planned", "title": "Ordination of Ministers of the Word", "year": "1535" },
+        { "status": "planned", "title": "Lectures on Genesis", "year": "1535", "detail": "chapters 1–9" },
+        { "status": "planned", "title": "The Smalcald Articles", "year": "1537" }
+      ]
+    },
+
+    {
+      "id": "period-5",
+      "name": "Period 5: 1538–1546",
+      "years": "1538–1546",
+      "accent": "#222326",
+      "accent_name": "charcoal",
+      "entries": [
+        { "status": "planned", "title": "Letters", "year": "1538–1546", "detail": "Luther's letters of these years (Currie)" },
+        { "status": "planned", "title": "The Three Creeds", "year": "1538" },
+        { "status": "planned", "title": "A Preface to All Good Hymn-Books", "year": "1538" },
+        { "status": "planned", "title": "Preface to Luther's German Writings", "year": "1539" },
+        { "status": "planned", "title": "On the Councils and the Churches", "year": "1539" },
+        { "status": "planned", "title": "Preface to Christian Songs, Latin and German, for Use at Funerals", "year": "1542" },
+        { "status": "planned", "title": "A Warning", "year": "1543" },
+        { "status": "planned", "title": "Preface to the House Postil", "year": "1544" },
+        { "status": "planned", "title": "Preface to Spiritual Hymns (Babst hymnal)", "year": "1545" },
+        { "status": "planned", "title": "Prefaces to the Books of the Bible", "year": "1545", "detail": "4 prefaces" },
+        { "status": "planned", "title": "Preface to Luther's Latin Writings", "year": "1545" }
       ]
     }
   ]

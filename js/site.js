@@ -30,28 +30,16 @@
     }
   }
 
-  function fmtMeta(entry, isLive) {
+  function fmtLiveMeta(entry) {
     var bits = [];
     if (entry.year != null) bits.push(String(entry.year));
     if (entry.vol) bits.push("Holman Vol. " + entry.vol);
-    // Live entries: only show a duration when we know the real one.
-    // Coming-soon entries: show the length estimate (obviously not final).
-    var time = isLive ? entry.duration : entry.estimated_length;
-    if (time) bits.push(time);
+    if (entry.duration) bits.push(entry.duration);
     return bits;
   }
 
-  function metaSpans(bits) {
-    var wrap = el("div", { cls: "card-meta" });
-    bits.forEach(function (b, i) {
-      if (i > 0) wrap.appendChild(el("span", { cls: "sep", text: "·" }));
-      wrap.appendChild(el("span", { text: b }));
-    });
-    return wrap;
-  }
-
   function renderWideCard(entry, mode) {
-    // mode === "live"       — a single video is published, fully available
+    // mode === "live"        — a fully-available video or completed playlist
     // mode === "in-progress" — a serialized work with some parts published
     var youtubeUrl = entry.youtube_url;
     var card = el("a", {
@@ -66,24 +54,21 @@
     var thumb = el("div", { cls: "card-live-thumb" });
     var vid = youTubeId(youtubeUrl);
     if (entry.thumbnail) {
-      // Explicit cover wins — a bespoke image set in the entry.
-      var imgCover = el("img", {
+      thumb.appendChild(el("img", {
         attrs: {
           src: entry.thumbnail,
           alt: "Cover — " + entry.title,
           loading: "lazy"
         }
-      });
-      thumb.appendChild(imgCover);
+      }));
     } else if (vid) {
-      var img = el("img", {
+      thumb.appendChild(el("img", {
         attrs: {
           src: "https://i.ytimg.com/vi/" + vid + "/hqdefault.jpg",
           alt: "Thumbnail — " + entry.title,
           loading: "lazy"
         }
-      });
-      thumb.appendChild(img);
+      }));
     } else {
       thumb.appendChild(el("span", { text: "▶ " + entry.title }));
     }
@@ -93,10 +78,9 @@
     body.appendChild(el("h4", { text: entry.title }));
     if (entry.subtitle) body.appendChild(el("p", { cls: "card-live-sub", text: entry.subtitle }));
 
-    var metaBits = fmtMeta(entry, true);
+    var metaBits = fmtLiveMeta(entry);
     if (metaBits.length) {
-      var metaLine = el("p", { cls: "card-live-meta", text: metaBits.join(" · ") });
-      body.appendChild(metaLine);
+      body.appendChild(el("p", { cls: "card-live-meta", text: metaBits.join(" · ") }));
     }
 
     if (mode === "in-progress") {
@@ -122,9 +106,6 @@
       body.appendChild(progress);
     }
 
-    // A playlist URL always opens the playlist, whether the series is
-    // still releasing (in-progress) or complete (live). A single-video
-    // URL opens that one video.
     var isPlaylist = /[?&]list=|\/playlist\?/.test(youtubeUrl || "");
     var btnText = isPlaylist ? "Watch the playlist ↗" : "Watch the video ↗";
     body.appendChild(el("span", { cls: "btn btn-primary", text: btnText }));
@@ -132,25 +113,73 @@
     return card;
   }
 
-  function renderRegularCard(entry) {
-    var card = el("div", { cls: "card card-soon" });
+  function renderPlannedLine(entry) {
+    var li = el("li", { cls: "planned-item" });
+    li.appendChild(el("span", { cls: "planned-title", text: entry.title }));
+    if (entry.year != null) {
+      li.appendChild(el("span", { cls: "planned-year", text: String(entry.year) }));
+    }
+    if (entry.detail) {
+      li.appendChild(el("span", { cls: "planned-detail", text: entry.detail }));
+    }
+    return li;
+  }
 
-    card.appendChild(el("h4", { cls: "card-title", text: entry.title }));
-    if (entry.subtitle) card.appendChild(el("p", { cls: "card-subtitle", text: entry.subtitle }));
+  function renderUpNext(upNext) {
+    var wrap = el("div", { cls: "up-next" });
+    wrap.appendChild(el("div", { cls: "up-next-eyebrow", text: "Up next" }));
+    var card = el("div", { cls: "up-next-card" });
+    card.appendChild(el("h3", { cls: "up-next-title", text: upNext.title }));
+    if (upNext.subtitle) {
+      card.appendChild(el("p", { cls: "up-next-sub", text: upNext.subtitle }));
+    }
+    if (upNext.note) {
+      card.appendChild(el("p", { cls: "up-next-note", text: upNext.note }));
+    }
+    card.appendChild(el("span", { cls: "up-next-badge", text: "coming soon" }));
+    wrap.appendChild(card);
+    return wrap;
+  }
 
-    var metaBits = fmtMeta(entry, false);
-    if (metaBits.length) card.appendChild(metaSpans(metaBits));
-
-    if (entry.estimated_episodes && entry.estimated_episodes > 1) {
-      card.appendChild(el("div", {
-        cls: "card-count",
-        text: "planned ≈ " + entry.estimated_episodes + " individual episodes"
-      }));
+  function renderPeriod(period) {
+    var sec = el("section", {
+      cls: "period",
+      attrs: { id: period.id, "data-accent-name": period.accent_name || "" }
+    });
+    if (period.accent) {
+      sec.style.setProperty("--period-accent", period.accent);
     }
 
-    if (entry.note) card.appendChild(el("p", { cls: "card-note", text: entry.note }));
+    var head = el("header", { cls: "period-head" });
+    head.appendChild(el("span", { cls: "period-strip", attrs: { "aria-hidden": "true" } }));
+    var headRow = el("div", { cls: "period-head-row" });
+    headRow.appendChild(el("h3", { cls: "period-name", text: period.name }));
+    if (period.accent_name) {
+      headRow.appendChild(el("span", { cls: "period-accent-tag", text: period.accent_name }));
+    }
+    head.appendChild(headRow);
+    sec.appendChild(head);
 
-    return card;
+    // Collect planned runs into a single <ul> each; cards sit between.
+    var container = el("div", { cls: "period-body" });
+    var plannedList = null;
+
+    period.entries.forEach(function (entry) {
+      var s = entry.status;
+      if (s === "live" || s === "in-progress") {
+        plannedList = null;
+        container.appendChild(renderWideCard(entry, s === "live" ? "live" : "in-progress"));
+      } else {
+        if (!plannedList) {
+          plannedList = el("ul", { cls: "planned-list" });
+          container.appendChild(plannedList);
+        }
+        plannedList.appendChild(renderPlannedLine(entry));
+      }
+    });
+
+    sec.appendChild(container);
+    return sec;
   }
 
   function renderRoadmap(data) {
@@ -158,59 +187,25 @@
     if (!root) return;
     root.innerHTML = "";
 
-    var totalAvailable = 0, totalPlanned = 0, totalComingSoon = 0;
+    if (data.up_next) {
+      root.appendChild(renderUpNext(data.up_next));
+    }
 
-    data.phases.forEach(function (phase) {
-      var pWrap = el("section", { cls: "phase", attrs: { id: phase.id } });
-
-      var head = el("header", { cls: "phase-head" });
-      head.appendChild(el("div", { cls: "phase-meta", text: phase.years || "" }));
-      head.appendChild(el("h3", { text: phase.name }));
-      if (phase.source) head.appendChild(el("p", { text: phase.source }));
-      if (phase.note) head.appendChild(el("p", { cls: "phase-note", text: phase.note }));
-      pWrap.appendChild(head);
-
-      phase.groups.forEach(function (group) {
-        var gWrap = el("div", { cls: "group", attrs: { id: group.id } });
-        var gHead = el("div", { cls: "group-head" });
-        gHead.appendChild(el("h4", { text: group.name }));
-        if (group.note) gHead.appendChild(el("p", { cls: "group-note", text: group.note }));
-        gWrap.appendChild(gHead);
-
-        var cards = el("div", { cls: "cards" });
-        group.entries.forEach(function (entry) {
-          if (entry.status === "live") {
-            cards.appendChild(renderWideCard(entry, "live"));
-            // A single-video entry is one piece; a complete playlist
-            // entry counts the videos it holds, so the "available"
-            // tally is videos a visitor can watch, not works.
-            totalAvailable += (entry.parts_total || 1);
-          } else if (entry.status === "in-progress") {
-            cards.appendChild(renderWideCard(entry, "in-progress"));
-            var pub = Math.max(0, Math.min(entry.parts_published || 0, entry.parts_total || 0));
-            var tot = Math.max(1, entry.parts_total || 1);
-            totalAvailable += pub;
-            totalPlanned += 1;        // the work itself still isn't complete
-            totalComingSoon += (tot - pub);
-          } else {
-            cards.appendChild(renderRegularCard(entry));
-            totalPlanned += 1;
-            totalComingSoon += (entry.estimated_episodes || 1);
-          }
-        });
-        gWrap.appendChild(cards);
-        pWrap.appendChild(gWrap);
+    var totalLive = 0;
+    (data.periods || []).forEach(function (period) {
+      root.appendChild(renderPeriod(period));
+      period.entries.forEach(function (entry) {
+        if (entry.status === "live") {
+          totalLive += (entry.parts_total || 1);
+        } else if (entry.status === "in-progress") {
+          totalLive += Math.max(0, Math.min(entry.parts_published || 0, entry.parts_total || 0));
+        }
       });
-
-      root.appendChild(pWrap);
     });
 
     var totalsEl = document.getElementById("roadmap-totals");
     if (totalsEl) {
-      totalsEl.innerHTML =
-        "<strong>" + totalAvailable + "</strong> available · " +
-        "<strong>" + totalPlanned + "</strong> works planned · " +
-        "<strong>≈ " + totalComingSoon + "</strong> episodes coming soon.";
+      totalsEl.innerHTML = "<strong>" + totalLive + "</strong> episodes live.";
     }
   }
 
@@ -218,8 +213,7 @@
     var root = document.getElementById("roadmap-list");
     if (!root) return;
     root.innerHTML = "";
-    var box = el("div", { cls: "group-note", text: msg });
-    root.appendChild(box);
+    root.appendChild(el("div", { cls: "roadmap-error", text: msg }));
   }
 
   function stampYear() {
@@ -252,12 +246,10 @@
       setOpen(toggle.getAttribute("aria-expanded") !== "true");
     });
 
-    // Tapping a menu link closes the panel so the target section is visible.
     menu.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", function () { setOpen(false); });
     });
 
-    // ESC closes and returns focus to the toggle.
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
         setOpen(false);
@@ -265,7 +257,6 @@
       }
     });
 
-    // Tap outside the header closes the panel.
     document.addEventListener("click", function (e) {
       if (toggle.getAttribute("aria-expanded") === "true" &&
           !nav.contains(e.target)) {
@@ -273,7 +264,6 @@
       }
     });
 
-    // Crossing back to desktop viewport should never leave the panel "open".
     var mq = window.matchMedia("(min-width: 781px)");
     var onChange = function (ev) { if (ev.matches) setOpen(false); };
     if (mq.addEventListener) mq.addEventListener("change", onChange);
@@ -284,10 +274,6 @@
     var btn = document.getElementById("back-to-top");
     if (!btn) return;
     var threshold = 400;
-
-    // Purely scroll-position driven: visible when scrolled past threshold,
-    // hidden otherwise. rAF-throttled so the class flips live during a
-    // smooth-scroll animation, not just when scroll events settle.
     var ticking = false;
     var update = function () {
       ticking = false;
@@ -304,9 +290,6 @@
     btn.addEventListener("click", function () {
       var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
-      // Drop focus so :focus-visible / mouse-focus doesn't leave the
-      // active colour stuck after the click, and hide immediately —
-      // the scroll listener will re-show it if the user scrolls down again.
       btn.blur();
       btn.classList.remove("visible");
     });
@@ -318,8 +301,6 @@
     stampYear();
     initNavMenu();
     initBackToTop();
-    // Only the roadmap page carries #roadmap-list; skip the fetch on
-    // other pages (privacy, etc.) so site.js is safe to reuse everywhere.
     if (!document.getElementById("roadmap-list")) return;
     fetch(DATA_URL, { cache: "no-cache" })
       .then(function (r) {
