@@ -12,7 +12,7 @@
       "years": "1507–1520",
       "accent": "#3E1014",
       "entries": [
-        { "status": "planned", "title": "Letters", "year": "1507–1520", "detail": "Luther's letters of these years (Currie)" },
+        { "num": 36, "title": "The Letters of Martin Luther", "subtitle": "Selected and Translated by Margaret A. Currie", "year": "1507–1520", "duration": "1 video", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLWHwGi-sNZAM", "thumbnail": "assets/cover-letters.jpg" },
         { "num": 1, "title": "The Ninety-Five Theses", "subtitle": "Disputation on the Power and Efficacy of Indulgences", "year": "Oct 1517", "vol": "I", "duration": "27 min", "status": "live", "youtube_url": "https://youtu.be/m0QvFTMnuWk" },
         { "status": "planned", "title": "Commentary on the Psalms", "year": "1519", "detail": "Psalms 1–22" },
         { "status": "planned", "title": "An Explanation of the Lord's Prayer for Simple Laymen", "year": "1519" },

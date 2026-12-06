@@ -76,14 +76,15 @@ follow-up.
 
 ## "Beans done ✅"
 
-When the whole task is finished, success or not, end with
-`Beans done ✅`. If anything is still running, end with
+End **every** turn where nothing is running with `Beans done ✅`.
+That includes turns where you stop to ask a question, wait for an
+OK, or hand something to the user to check — the broader task
+being unfinished does not change the sign-off; what matters is
+whether anything you started is still in flight right now. Only
+when something is actually still running — a Pages deploy you
+pushed and have not yet confirmed green, a background Bash job
+you are polling, a subagent that has not reported back — end with
 `⏳ Still running, not done` instead.
-
-The common traps: a Pages deploy you pushed and have not yet
-confirmed green; a background Bash job you are polling; a subagent
-that has not reported back. Any of those means the task is still
-running, so use `⏳ Still running, not done`.
 
 Anything that failed or that you could not check goes above the
 sign-off in plain language, never swept under it.
