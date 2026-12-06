@@ -310,6 +310,34 @@ h3 { font-size: 1.15rem; line-height: 1.25; letter-spacing: 0.02em; }
 }
 .roadmap-totals strong { color: var(--brass); font-weight: 600; }
 
+/* ---------- Period jump nav (static anchors, no JS) ---------- */
+
+.period-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.9rem;
+  margin: 0 0 1.6rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--card-border);
+  border-radius: 2px;
+  font-family: var(--sans);
+}
+.period-jump a {
+  display: inline-block;
+  color: var(--brass);
+  border-bottom: 1px solid transparent;
+  padding: 0.15rem 0.35rem;
+  font-size: 1rem;
+  letter-spacing: 0.03em;
+  transition: color .18s, border-color .18s;
+}
+.period-jump a:hover,
+.period-jump a:focus-visible {
+  color: #E8C051;
+  border-bottom-color: currentColor;
+  outline: none;
+}
+
 /* ---------- Up next card (one, above the periods) ---------- */
 
 .up-next {
