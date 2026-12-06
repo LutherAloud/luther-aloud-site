@@ -135,7 +135,6 @@
     }
 
     var head = el("header", { cls: "period-head" });
-    head.appendChild(el("div", { cls: "period-rules", attrs: { "aria-hidden": "true" } }));
     head.appendChild(el("h3", { cls: "period-name", text: period.name }));
     sec.appendChild(head);
 

@@ -331,18 +331,13 @@ h3 { font-size: 1.15rem; line-height: 1.25; letter-spacing: 0.02em; }
 .period {
   /* --period-accent is set per section via inline style from JSON. */
   --period-accent: var(--oxblood);
-  margin: 0 0 3rem;
+  margin: 2rem 0 3rem;
+  /* Jump-link target: clear the sticky site header + a small gap. */
+  scroll-margin-top: 100px;
 }
+.period:first-of-type { margin-top: 0; }
 .period-head {
   margin-bottom: 1.2rem;
-}
-/* Gold double rule above the heading band: two 1px gold lines, 3px apart. */
-.period-rules {
-  display: block;
-  height: 5px;
-  border-top: 1px solid var(--brass);
-  border-bottom: 1px solid var(--brass);
-  margin-bottom: 0.6rem;
 }
 /* Full-width band in the period's colour, 1px gold outline so Period 1's
    oxblood band still reads on the oxblood page. Cream heading text on top. */
