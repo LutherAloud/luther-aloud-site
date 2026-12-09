@@ -74,6 +74,14 @@ result.** A push isn't finished until the deploy is green; a green
 the other. If the deploy failed, the fix is the next task, not a
 follow-up.
 
+**Routine data-only updates merge straight to main — no branch
+screenshot, no wait.** A counter bump, a planned-line-to-card flip
+whose shape matches a card already live (same renderer, same CSS),
+and the like: edit, commit, fast-forward merge to main, push. Show
+a preview first, on a branch, only when the change introduces a
+**new cover** or when it changes the **layout or style** of the
+page (CSS, HTML structure, or a new render path in site.js).
+
 ## "Beans done ✅"
 
 End **every** turn where nothing is running with `Beans done ✅`.
