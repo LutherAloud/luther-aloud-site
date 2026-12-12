@@ -43,7 +43,7 @@
     // mode === "in-progress" — a serialized work with some parts published
     var youtubeUrl = entry.youtube_url;
     var card = el("a", {
-      cls: "card card-live" + (mode === "in-progress" ? " card-in-progress" : ""),
+      cls: "card card-live",
       attrs: {
         href: youtubeUrl || "https://youtube.com/@LutherAloud",
         target: "_blank",
@@ -54,19 +54,24 @@
     var thumb = el("div", { cls: "card-live-thumb" });
     var vid = youTubeId(youtubeUrl);
     if (entry.thumbnail) {
+      // Decorative: the title is read as the heading right after.
       thumb.appendChild(el("img", {
         attrs: {
           src: entry.thumbnail,
-          alt: "Cover — " + entry.title,
-          loading: "lazy"
+          alt: "",
+          loading: "lazy",
+          width: "1280",
+          height: "720"
         }
       }));
     } else if (vid) {
       thumb.appendChild(el("img", {
         attrs: {
           src: "https://i.ytimg.com/vi/" + vid + "/hqdefault.jpg",
-          alt: "Thumbnail — " + entry.title,
-          loading: "lazy"
+          alt: "",
+          loading: "lazy",
+          width: "480",
+          height: "360"
         }
       }));
     } else {

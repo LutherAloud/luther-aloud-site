@@ -1,8 +1,7 @@
 {
   "meta": {
     "channel_url": "https://youtube.com/@LutherAloud",
-    "about_video_description": "Luther Aloud narrates Martin Luther's works — one work per episode, in the order he wrote them, from the Ninety-Five Theses of 1517 through the sermons, commentaries, and letters of his last years. The audio is the point; where it's shown as video, the picture is a still cover and the narration plays over it.",
-    "last_updated": "2026-12-06"
+    "about_video_description": "Luther Aloud narrates Martin Luther's works, in the order he wrote them, from the Ninety-Five Theses of 1517 through the sermons, commentaries, and letters of his last years. The audio is the point; where it's shown as video, the picture is a still cover and the narration plays over it."
   },
 
   "periods": [
@@ -13,24 +12,24 @@
       "accent": "#3E1014",
       "entries": [
         { "num": 36, "title": "The Letters of Martin Luther", "subtitle": "Selected and Translated by Margaret A. Currie", "year": "1507–1520", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLWHwGi-sNZAM", "thumbnail": "assets/cover-letters.jpg" },
-        { "num": 1, "title": "The Ninety-Five Theses", "subtitle": "Disputation on the Power and Efficacy of Indulgences", "year": "Oct 1517", "vol": "I", "duration": "27 min", "status": "live", "youtube_url": "https://youtu.be/m0QvFTMnuWk" },
+        { "num": 1, "title": "The Ninety-Five Theses", "subtitle": "Disputation on the Power and Efficacy of Indulgences", "year": "1517", "vol": "I", "duration": "27 min", "status": "live", "youtube_url": "https://youtu.be/m0QvFTMnuWk" },
         { "num": 38, "title": "Commentary on the First Twenty-Two Psalms", "subtitle": "Operationes in Psalmos", "year": "1519", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLdYRlqWirqNg", "thumbnail": "assets/cover-psalms.jpg" },
         { "status": "planned", "title": "An Explanation of the Lord's Prayer for Simple Laymen", "year": "1519" },
         { "status": "planned", "title": "A Meditation on Christ's Passion", "year": "1519", "detail": "Church Postil, Good Friday" },
-        { "num": 2, "title": "A Treatise on Baptism", "subtitle": "The Holy and Blessed Sacrament of Baptism", "year": "Nov 1519", "vol": "I", "duration": "35 min", "status": "live", "youtube_url": "https://youtu.be/Yaod9sy8Ago", "thumbnail": "assets/cover-baptism.jpg" },
-        { "num": 3, "title": "A Treatise Concerning the Blessed Sacrament and Concerning the Brotherhoods", "subtitle": "The Holy and True Body of Christ", "year": "late 1519", "vol": "II", "duration": "52 min", "status": "live", "youtube_url": "https://youtu.be/367Bv84qsJg", "thumbnail": "assets/cover-blessed-sacrament.jpg" },
-        { "num": 7, "title": "A Discussion of Confession", "subtitle": "Confitendi Ratio", "year": "Apr 1520", "vol": "I", "duration": "42 min", "status": "live", "youtube_url": "https://youtu.be/Dm82LNLmgJI", "thumbnail": "assets/cover-confession.jpg" },
-        { "num": 10, "title": "A Treatise on the New Testament", "subtitle": "That Is, the Holy Mass", "year": "Aug 1520", "vol": "I", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLRZowPcnWCEk", "thumbnail": "assets/cover-new-testament.jpg", "parts_total": 2 },
-        { "num": 5, "title": "A Treatise Concerning the Ban", "subtitle": "Ein Sermon von dem Bann", "year": "early 1520", "vol": "II", "duration": "40 min", "status": "live", "youtube_url": "https://youtu.be/FGi6TUhmRro", "thumbnail": "assets/cover-ban.jpg" },
+        { "num": 2, "title": "A Treatise on Baptism", "subtitle": "The Holy and Blessed Sacrament of Baptism", "year": "1519", "vol": "I", "duration": "35 min", "status": "live", "youtube_url": "https://youtu.be/Yaod9sy8Ago", "thumbnail": "assets/cover-baptism.jpg" },
+        { "num": 3, "title": "A Treatise Concerning the Blessed Sacrament and Concerning the Brotherhoods", "subtitle": "The Holy and True Body of Christ", "year": "1519", "vol": "II", "duration": "52 min", "status": "live", "youtube_url": "https://youtu.be/367Bv84qsJg", "thumbnail": "assets/cover-blessed-sacrament.jpg" },
+        { "num": 7, "title": "A Discussion of Confession", "subtitle": "Confitendi Ratio", "year": "1520", "vol": "I", "duration": "42 min", "status": "live", "youtube_url": "https://youtu.be/Dm82LNLmgJI", "thumbnail": "assets/cover-confession.jpg" },
+        { "num": 10, "title": "A Treatise on the New Testament", "subtitle": "That Is, the Holy Mass", "year": "1520", "vol": "I", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLRZowPcnWCEk", "thumbnail": "assets/cover-new-testament.jpg", "parts_total": 2 },
+        { "num": 5, "title": "A Treatise Concerning the Ban", "subtitle": "Ein Sermon von dem Bann", "year": "1520", "vol": "II", "duration": "40 min", "status": "live", "youtube_url": "https://youtu.be/FGi6TUhmRro", "thumbnail": "assets/cover-ban.jpg" },
         { "num": 6, "title": "A Brief Explanation of the Ten Commandments, the Creed, and the Lord's Prayer", "subtitle": "Eine kurze Form der zehn Gebote, eine kurze Form des Glaubens, eine kurze Form des Vaterunsers", "year": "1520", "vol": "II", "duration": "57 min", "status": "live", "youtube_url": "https://youtu.be/nZFd0U-OJvc", "thumbnail": "assets/cover-brief-explanation.jpg" },
         { "status": "planned", "title": "The Magnificat", "year": "1520" },
         { "status": "planned", "title": "A Treatise on Usury", "year": "1520" },
-        { "num": 4, "title": "The Fourteen of Consolation", "year": "1519–20", "vol": "I", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLOnemTVydpDA", "thumbnail": "assets/cover-fourteen-of-consolation.jpg", "parts_total": 2 },
-        { "num": 8, "title": "A Treatise on Good Works", "year": "May 1520", "vol": "I", "duration": "10 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLC8d1nYZiD6o", "thumbnail": "assets/cover-good-works.jpg", "parts_total": 10 },
-        { "num": 9, "title": "The Papacy at Rome", "subtitle": "An Answer to the Celebrated Romanist at Leipzig", "year": "Jun 1520", "vol": "I", "duration": "3 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLY62q8RxAVHk", "thumbnail": "assets/cover-papacy-at-rome.jpg", "parts_total": 3 },
-        { "num": 11, "title": "An Open Letter to the Christian Nobility", "subtitle": "Of the German Nation Concerning the Reform of the Christian Estate", "year": "Aug 1520", "vol": "II", "duration": "5 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLBD3iqjh0kYo", "thumbnail": "assets/cover-christian-nobility.jpg", "parts_total": 5 },
-        { "num": 12, "title": "The Babylonian Captivity of the Church", "subtitle": "A Prelude", "year": "Oct 1520", "vol": "II", "duration": "5 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLLkrgyPzP7WU", "thumbnail": "assets/cover-babylonian-captivity.jpg", "parts_total": 5 },
-        { "num": 13, "title": "A Treatise on Christian Liberty", "subtitle": "De Libertate Christiana", "year": "Nov 1520", "vol": "II", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLMGT_Tjl06CY", "thumbnail": "assets/cover-christian-liberty.jpg", "parts_total": 2 }
+        { "num": 4, "title": "The Fourteen of Consolation", "year": "1519–1520", "vol": "I", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLOnemTVydpDA", "thumbnail": "assets/cover-fourteen-of-consolation.jpg", "parts_total": 2 },
+        { "num": 8, "title": "A Treatise on Good Works", "year": "1520", "vol": "I", "duration": "10 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLC8d1nYZiD6o", "thumbnail": "assets/cover-good-works.jpg", "parts_total": 10 },
+        { "num": 9, "title": "The Papacy at Rome", "subtitle": "An Answer to the Celebrated Romanist at Leipzig", "year": "1520", "vol": "I", "duration": "3 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLY62q8RxAVHk", "thumbnail": "assets/cover-papacy-at-rome.jpg", "parts_total": 3 },
+        { "num": 11, "title": "An Open Letter to the Christian Nobility", "subtitle": "Of the German Nation Concerning the Reform of the Christian Estate", "year": "1520", "vol": "II", "duration": "5 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLBD3iqjh0kYo", "thumbnail": "assets/cover-christian-nobility.jpg", "parts_total": 5 },
+        { "num": 12, "title": "The Babylonian Captivity of the Church", "subtitle": "A Prelude", "year": "1520", "vol": "II", "duration": "5 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLLkrgyPzP7WU", "thumbnail": "assets/cover-babylonian-captivity.jpg", "parts_total": 5 },
+        { "num": 13, "title": "A Treatise on Christian Liberty", "subtitle": "De Libertate Christiana", "year": "1520", "vol": "II", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLMGT_Tjl06CY", "thumbnail": "assets/cover-christian-liberty.jpg", "parts_total": 2 }
       ]
     },
 

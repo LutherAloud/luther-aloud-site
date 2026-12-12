@@ -6,8 +6,6 @@
   --brass-soft: #B78F1E;
   --brass-glow: rgba(201, 162, 39, 0.35);
   --parchment: #F4EBD8;
-  --parchment-dim: #D9CDB2;
-  --ink: #1B0508;
   --ink-soft: rgba(244, 235, 216, 0.78);
   --ink-mute: rgba(244, 235, 216, 0.55);
   --card-bg: rgba(255, 250, 235, 0.04);
@@ -233,13 +231,6 @@ h3 { font-size: 1.15rem; line-height: 1.25; letter-spacing: 0.02em; }
   width: 64px; height: 2px;
   background: var(--brass);
 }
-.section-lede {
-  color: var(--ink-soft);
-  max-width: 780px;
-  font-size: 1.1rem;
-  margin-bottom: 2rem;
-}
-
 /* ---------- about ---------- */
 
 .about-grid {
@@ -254,17 +245,6 @@ h3 { font-size: 1.15rem; line-height: 1.25; letter-spacing: 0.02em; }
   font-size: clamp(1.45rem, 2.4vw, 1.85rem);
   line-height: 1.5;
 }
-.pillars {
-  list-style: none; padding: 0; margin: 1.6rem 0 0;
-  display: grid; gap: 0.9rem;
-}
-.pillars li {
-  padding-left: 1rem;
-  border-left: 2px solid var(--brass);
-  color: var(--ink-soft);
-  font-size: 0.98rem;
-}
-.pillars strong { color: var(--parchment); font-weight: 600; }
 
 .about-video { position: relative; }
 .video-frame {
@@ -295,8 +275,6 @@ h3 { font-size: 1.15rem; line-height: 1.25; letter-spacing: 0.02em; }
   font-style: italic;
   text-align: center;
 }
-
-/* ---------- roadmap ---------- */
 
 /* ---------- Period jump nav (static anchors, no JS) ---------- */
 
@@ -408,48 +386,7 @@ h3 { font-size: 1.15rem; line-height: 1.25; letter-spacing: 0.02em; }
   background: var(--card-bg);
   border: 1px solid var(--card-border);
   border-radius: 2px;
-  transition:
-    transform .12s,
-    border-color .35s cubic-bezier(.4, 0, .2, 1),
-    background .35s cubic-bezier(.4, 0, .2, 1),
-    opacity .35s cubic-bezier(.4, 0, .2, 1),
-    filter .35s cubic-bezier(.4, 0, .2, 1);
-}
-.card-title {
-  font-family: var(--serif);
-  font-weight: 600;
-  font-size: 1.4rem;
-  line-height: 1.25;
-  color: var(--parchment);
-  margin: 0 0 0.4rem;
-  /* Cap very long titles to three lines so uniform-height cards stay uniform. */
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-.card-subtitle {
-  font-size: 1.1rem;
-  color: var(--ink-mute);
-  font-style: italic;
-  margin: 0 0 0.5rem;
-}
-.card-meta {
-  font-family: var(--sans);
-  font-size: 1.15rem;
-  color: var(--ink-mute);
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 0.8rem;
-  margin-top: 0.6rem;
-}
-.card-meta span::before { content: ""; }
-.card-meta .sep { color: var(--oxblood-line); }
-.card-note {
-  font-size: 1.1rem;
-  color: var(--ink-mute);
-  font-style: italic;
-  margin-top: 0.5rem;
+  transition: transform .12s, border-color .35s cubic-bezier(.4, 0, .2, 1);
 }
 
 /* live card = the LIVE episode with thumbnail */
@@ -463,7 +400,15 @@ h3 { font-size: 1.15rem; line-height: 1.25; letter-spacing: 0.02em; }
   border: 1px solid var(--brass);
   align-items: center;
 }
-.card-live:hover { transform: translateY(-1px); border-color: #E8C051; }
+.card-live:hover,
+.card-live:focus-visible {
+  transform: translateY(-1px);
+  border-color: #E8C051;
+}
+.card-live:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 3px;
+}
 .card-live-thumb {
   position: relative;
   aspect-ratio: 16 / 9;
@@ -478,12 +423,6 @@ h3 { font-size: 1.15rem; line-height: 1.25; letter-spacing: 0.02em; }
   text-align: center; padding: 1rem;
 }
 .card-live-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.card-live-thumb .play-badge {
-  position: absolute; bottom: 8px; right: 8px;
-  background: var(--brass); color: var(--oxblood-deep);
-  padding: 3px 8px; font-family: var(--sans); font-size: 0.7rem; letter-spacing: 0.1em;
-  text-transform: uppercase; font-weight: 600;
-}
 .card-live-body h4 {
   font-family: var(--serif); font-size: 1.9rem; font-weight: 700;
   color: var(--parchment); margin: 0 0 0.3rem;
@@ -521,6 +460,16 @@ h3 { font-size: 1.15rem; line-height: 1.25; letter-spacing: 0.02em; }
   font-size: 1.05rem;
   color: var(--parchment);
   margin: 0.45rem 0 0;
+}
+
+/* Only shown if the episodes.json fetch fails; keep visible but non-alarming. */
+.roadmap-error {
+  padding: 1rem 1.2rem;
+  border: 1px dashed var(--card-border);
+  border-radius: 2px;
+  color: var(--ink-soft);
+  font-family: var(--sans);
+  font-size: 1.05rem;
 }
 
 /* ---------- static document pages (privacy, etc.) ---------- */

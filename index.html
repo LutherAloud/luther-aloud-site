@@ -15,7 +15,7 @@
 <link rel="icon" href="assets/rose.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -73,7 +73,7 @@
           </p>
         </div>
         <aside class="about-video">
-          <div class="video-frame vertical" id="about-video-frame">
+          <div class="video-frame vertical">
             <video controls preload="metadata" playsinline
                    poster="assets/about-poster.jpg">
               <source src="assets/about.mp4" type="video/mp4">
@@ -94,14 +94,14 @@
       <h2>Episodes &amp; Roadmap</h2>
 
       <nav class="period-jump" aria-label="Jump to a period">
-        <a href="#period-1">1507&ndash;1520</a>
-        <a href="#period-2">1521&ndash;1522</a>
-        <a href="#period-3">1523&ndash;1529</a>
-        <a href="#period-4">1530&ndash;1537</a>
-        <a href="#period-5">1538&ndash;1546</a>
+        <a href="#period-1" aria-label="Period 1, 1507 to 1520">1507&ndash;1520</a>
+        <a href="#period-2" aria-label="Period 2, 1521 to 1522">1521&ndash;1522</a>
+        <a href="#period-3" aria-label="Period 3, 1523 to 1529">1523&ndash;1529</a>
+        <a href="#period-4" aria-label="Period 4, 1530 to 1537">1530&ndash;1537</a>
+        <a href="#period-5" aria-label="Period 5, 1538 to 1546">1538&ndash;1546</a>
       </nav>
 
-      <div id="roadmap-list"></div>
+      <div id="roadmap-list" aria-live="polite"></div>
     </div>
   </section>
 

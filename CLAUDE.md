@@ -15,8 +15,9 @@ Start from `scripts/cover-template.html`. Substitute the two placeholders:
 - `__TITLE__` — the work's English title, e.g. `A Treatise on Good Works`.
   Capitalised exactly as it appears on the roadmap card; the template
   handles the line break at 140px / `padding: 0 180px`.
-- `__YEAR__` — the year on the byline, e.g. `1520` or `1517`. Single year
-  only — the byline reads `Martin Luther · <year>`.
+- `__YEAR__` — the year on the byline, e.g. `1520` or `1517`. A range
+  like `1507–1520` (en dash, no spaces) also fits — the template accepts
+  any short string. The byline reads `Martin Luther · <year>`.
 
 Render the substituted HTML at exactly `1920 × 1080` with Playwright (or
 any headless Chromium) and save the screenshot as a PNG. The background
@@ -51,15 +52,18 @@ display. **Existing cards stay as they are** unless the user asks for a
 specific one to be redone; policy changes do not trigger retroactive
 regeneration.
 
-## What kind of card uses what
+## What the roadmap renders
 
-- **Single-episode card** (one video, one card) → render one cover from
-  the template with that episode's title and year.
-- **Multi-part work** (serialised across a YouTube playlist) → one
-  playlist card, one cover from the template with the work's title and
-  the year of the first part. Do not render per-part covers for the site.
-- **Coming Soon card** → no cover; those render as text-only tiles with
-  the dimmer `.card-soon` styling in `css/style.css`.
+Each period's entries are one of two things:
+
+- **Live card** — rendered by `renderWideCard` in `js/site.js`, styled
+  by `.card-live*` in `css/style.css`. One per work, single-episode or
+  multi-part playlist alike; a multi-part work gets one card with the
+  work's title and a cover from the template, not per-part covers.
+- **Planned line** — rendered by `renderPlannedLine`, styled by
+  `.planned-*`. A text row (title, year, optional detail). No cover,
+  no YouTube link. When an episode goes live, the planned line flips
+  to a live card in the same slot.
 
 ## Pushing changes
 
@@ -73,6 +77,15 @@ result.** A push isn't finished until the deploy is green; a green
 (`.github/workflows/pages.yml`) to completion and say so one way or
 the other. If the deploy failed, the fix is the next task, not a
 follow-up.
+
+**Caveat for the Claude Code sandbox:** in this session's proxy both
+`gh api repos/stood6363/...` (chased to a numeric-ID path the proxy
+refuses) and `gh api repos/LutherAloud/...` ("access not enabled";
+`add_repo LutherAloud/luther-aloud-site` is refused by a same-name
+checkout collision) return 403, and `curl https://lutheraloud.org/`
+is 403'd too. So the deploy can't be polled from inside the session.
+Report the push as deploy-unverified and leave the live check to the
+user.
 
 **Routine data-only updates merge straight to main — no branch
 screenshot, no wait.** A counter bump, a planned-line-to-card flip
