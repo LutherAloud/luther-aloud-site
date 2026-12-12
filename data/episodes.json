@@ -14,7 +14,7 @@
       "entries": [
         { "num": 36, "title": "The Letters of Martin Luther", "subtitle": "Selected and Translated by Margaret A. Currie", "year": "1507–1520", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLWHwGi-sNZAM", "thumbnail": "assets/cover-letters.jpg" },
         { "num": 1, "title": "The Ninety-Five Theses", "subtitle": "Disputation on the Power and Efficacy of Indulgences", "year": "Oct 1517", "vol": "I", "duration": "27 min", "status": "live", "youtube_url": "https://youtu.be/m0QvFTMnuWk" },
-        { "num": 38, "title": "Commentary on the First Twenty-Two Psalms", "subtitle": "Operationes in Psalmos", "year": "1519", "duration": "1 video", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLdYRlqWirqNg", "thumbnail": "assets/cover-psalms.jpg" },
+        { "num": 38, "title": "Commentary on the First Twenty-Two Psalms", "subtitle": "Operationes in Psalmos", "year": "1519", "duration": "2 videos", "status": "live", "youtube_url": "https://www.youtube.com/playlist?list=PLdYRlqWirqNg", "thumbnail": "assets/cover-psalms.jpg" },
         { "status": "planned", "title": "An Explanation of the Lord's Prayer for Simple Laymen", "year": "1519" },
         { "status": "planned", "title": "A Meditation on Christ's Passion", "year": "1519", "detail": "Church Postil, Good Friday" },
         { "num": 2, "title": "A Treatise on Baptism", "subtitle": "The Holy and Blessed Sacrament of Baptism", "year": "Nov 1519", "vol": "I", "duration": "35 min", "status": "live", "youtube_url": "https://youtu.be/Yaod9sy8Ago", "thumbnail": "assets/cover-baptism.jpg" },
