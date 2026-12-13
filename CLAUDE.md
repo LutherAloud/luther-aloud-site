@@ -102,10 +102,17 @@ That includes turns where you stop to ask a question, wait for an
 OK, or hand something to the user to check — the broader task
 being unfinished does not change the sign-off; what matters is
 whether anything you started is still in flight right now. Only
-when something is actually still running — a Pages deploy you
-pushed and have not yet confirmed green, a background Bash job
-you are polling, a subagent that has not reported back — end with
+when something is actually still running — a background Bash job
+you are polling, a subagent that has not reported back, a workflow
+whose outcome you can watch and intend to act on — end with
 `⏳ Still running, not done` instead.
+
+**A Pages deploy you can't watch doesn't count as still running.**
+This session's proxy blocks every route to the deploy's status (gh
+api on both repo names, api.github.com, lutheraloud.org), so a
+push to `main` is where your work ends. Report the push as
+triggered and deploy-unverified, leave the live check to the user,
+and sign off with `Beans done ✅`.
 
 When you sign off with `⏳ Still running, not done`, add a rough
 guess of the time left in brackets, e.g.
