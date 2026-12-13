@@ -107,5 +107,12 @@ pushed and have not yet confirmed green, a background Bash job
 you are polling, a subagent that has not reported back — end with
 `⏳ Still running, not done` instead.
 
+When you sign off with `⏳ Still running, not done`, add a rough
+guess of the time left in brackets, e.g.
+`⏳ Still running, not done (ETA ~1 min)`, from typical durations
+you already know (a Pages deploy is ~1 min; a workflow build,
+whatever its measured runtime is). Don't spend time calculating;
+write `(ETA unknown)` if you have no basis.
+
 Anything that failed or that you could not check goes above the
 sign-off in plain language, never swept under it.
